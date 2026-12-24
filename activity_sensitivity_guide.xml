@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/x5_bg_obsidian"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/btnBackSensitivity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingVertical="8dp"
+            android:text="← Dashboard"
+            android:textColor="@color/x5_blue_soft"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Sensitivity Guide"
+                android:textColor="@color/x5_text_primary"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvCurrentPreset"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Balanced"
+                android:textColor="@color/x5_blue_soft"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Presets -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPresetBalanced"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:text="Balanced"
+                android:textAllCaps="false"
+                android:textSize="12sp"
+                android:textColor="@color/x5_text_primary"
+                app:strokeColor="@color/x5_border_hairline"
+                app:cornerRadius="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPresetFast"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:text="Fast Flick"
+                android:textAllCaps="false"
+                android:textSize="12sp"
+                android:textColor="@color/x5_text_primary"
+                app:strokeColor="@color/x5_border_hairline"
+                app:cornerRadius="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPresetPrecision"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="Precision"
+                android:textAllCaps="false"
+                android:textSize="12sp"
+                android:textColor="@color/x5_text_primary"
+                app:strokeColor="@color/x5_border_hairline"
+                app:cornerRadius="8dp" />
+        </LinearLayout>
+
+        <!-- Sliders Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card_dark"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="General Camera"
+                    android:textColor="@color/x5_text_secondary"
+                    android:textSize="13sp" />
+                <TextView
+                    android:id="@+id/tvGeneralValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:text="95"
+                    android:textColor="@color/x5_text_primary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+            <SeekBar
+                android:id="@+id/sbGeneral"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="150"
+                android:progress="95"
+                android:progressTint="@color/x5_blue_bright"
+                android:thumbTint="@color/x5_blue_soft" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Red Dot / Holo"
+                    android:textColor="@color/x5_text_secondary"
+                    android:textSize="13sp" />
+                <TextView
+                    android:id="@+id/tvRedDotValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:text="88"
+                    android:textColor="@color/x5_text_primary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+            <SeekBar
+                android:id="@+id/sbRedDot"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="150"
+                android:progress="88"
+                android:progressTint="@color/x5_blue_bright"
+                android:thumbTint="@color/x5_blue_soft" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="2× Scope"
+                    android:textColor="@color/x5_text_secondary"
+                    android:textSize="13sp" />
+                <TextView
+                    android:id="@+id/tvScope2xValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:text="72"
+                    android:textColor="@color/x5_text_primary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+            <SeekBar
+                android:id="@+id/sbScope2x"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="150"
+                android:progress="72"
+                android:progressTint="@color/x5_blue_bright"
+                android:thumbTint="@color/x5_blue_soft" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="4× Scope"
+                    android:textColor="@color/x5_text_secondary"
+                    android:textSize="13sp" />
+                <TextView
+                    android:id="@+id/tvScope4xValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:text="55"
+                    android:textColor="@color/x5_text_primary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+            <SeekBar
+                android:id="@+id/sbScope4x"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="150"
+                android:progress="55"
+                android:progressTint="@color/x5_blue_bright"
+                android:thumbTint="@color/x5_blue_soft" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Gyroscope"
+                    android:textColor="@color/x5_text_secondary"
+                    android:textSize="13sp" />
+                <TextView
+                    android:id="@+id/tvGyroValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:text="105"
+                    android:textColor="@color/x5_text_primary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+            <SeekBar
+                android:id="@+id/sbGyro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="200"
+                android:progress="105"
+                android:progressTint="@color/x5_blue_bright"
+                android:thumbTint="@color/x5_blue_soft" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSaveSensitivity"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="16dp"
+                android:text="@string/action_save"
+                android:textAllCaps="false"
+                app:backgroundTint="@color/x5_blue_primary"
+                app:cornerRadius="10dp" />
+        </LinearLayout>
+
+        <!-- Device Information Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card_dark"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Device Information"
+                android:textColor="@color/x5_text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvDeviceDetails"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="monospace"
+                android:lineSpacingExtra="5dp"
+                android:textColor="@color/x5_text_secondary"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvDpiAdvice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="@color/x5_blue_soft"
+                android:textSize="13sp"
+                android:lineSpacingExtra="2dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">X5 Gaming Touch</string>
+    <string name="notification_channel_name">Floating Overlay Service</string>
+    <string name="notification_channel_desc">Keeps the draggable X5 circular overlay button available over other apps.</string>
+    <string name="notification_title">X5 Gaming Touch active</string>
+    <string name="notification_body">Tap the floating X5 button for quick controls. No tap injection is used.</string>
+
+    <string name="status_permission_granted">Granted</string>
+    <string name="status_permission_required">Required</string>
+    <string name="status_permission_optional">Optional</string>
+    <string name="status_overlay_active">Running over apps</string>
+    <string name="status_overlay_idle">Stopped</string>
+
+    <string name="action_start_overlay">Start Overlay</string>
+    <string name="action_stop_overlay">Stop Overlay</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_grant_permission">Grant Permission</string>
+    <string name="action_manage_permissions">Permissions</string>
+    <string name="action_enable_overlay">Enable Display Over Apps</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_start_demo">Start Practice</string>
+    <string name="action_stop_demo">Stop Practice</string>
+    <string name="action_save">Save Profile</string>
+
+    <string name="practice_ready_prompt">Tap Start Practice to test speed and reaction inside this safe arena.</string>
+    <string name="practice_complete_prompt">Session complete. Review your results or run again.</string>
+
+    <string name="toast_overlay_started">Floating X5 button active</string>
+    <string name="toast_overlay_stopped">Floating X5 button stopped</string>
+    <string name="toast_grant_overlay_first">Grant Display over other apps first</string>
+    <string name="toast_notif_not_needed">Notification permission is granted automatically below Android 13</string>
+    <string name="toast_sensitivity_saved">Sensitivity profile saved</string>
+</resources>
